@@ -9,6 +9,8 @@ tags:
 
 # Computer Vision
 
+Visual tasks demand different kinds of spatial information. Recognizing an object, outlining its pixels and tracking it across frames place different demands on a representation. The studies here also test which cues survive a change of dataset.
+
 ## Descriptors and correspondence
 
 - **SIFT** - Extracts local descriptors invariant to scale and rotation for matching objects or scenes across images; robustness to viewpoint and illumination changes is empirical, not unlimited invariance. [Lowe 2004](<https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf> "Distinctive Image Features from Scale-Invariant Keypoints; IJCV").
